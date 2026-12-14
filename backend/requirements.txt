@@ -5,5 +5,5 @@ python-dotenv>=1.2.4
 trafilatura>=2.4.0
 pydantic>=2.14.4
 sqlalchemy>=2.1.9
-psycopg[binary]>=3.3.9
+psycopg[binary]>=3.3.10
 pyjwt>=2.15.1
